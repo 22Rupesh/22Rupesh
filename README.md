@@ -104,18 +104,6 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Rupesh's GitHub Stats](https://github-readme-stats.shion.dev/api?username=22Rupesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![Rupesh's GitHub Streak](https://streak-stats.demolab.com/?user=22Rupesh&theme=dark&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=22Rupesh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Let's Connect
