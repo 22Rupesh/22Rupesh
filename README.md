@@ -25,19 +25,6 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 
 ---
 
-## 📊 ghfind card
-
-<a href="https://ghfind.com/u/22Rupesh?ref=badge">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/22Rupesh?variant=radar&theme=dark" />
-    <img src="https://ghfind.com/api/card/mini/22Rupesh?variant=radar&theme=light" alt="22Rupesh ghfind developer score card" width="440" />
-  </picture>
-</a>
-
-Live score card from [ghfind](https://ghfind.com/u/22Rupesh) — updates automatically.
-
----
-
 ## 🛠️ Tech Stack
 
 ### 💻 Languages
