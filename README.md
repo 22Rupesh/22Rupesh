@@ -15,12 +15,26 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 
 ## 🚀 About Me
 
-- 💻 Full-stack developer shipping with **React, Next.js, TypeScript, Node.js** and **Go**
-- 🤖 Building **agentic RAG and multi-agent AI** systems with **FastAPI, Qdrant** and **Groq**
-- ⚙️ Automating ML workflows with **DVC, MLflow** and **Streamlit**
+- 💻 **MERN stack** engineer shipping with **React, Next.js, TypeScript, Express, Node.js** and **MongoDB**
+- 🐍 Building with **Python** across **agentic RAG and multi-agent AI** systems (**FastAPI, Qdrant, Groq**) and end-to-end ML pipelines
+- ⚙️ Automating ML workflows with **DVC, MLflow** and **Streamlit**; containerising services with **Docker**
+- ☁️ Deploying full-stack apps on **Vercel/Render** and exploring **AWS** plus **MCP** tool integrations
 - 🧠 Practising data structures and algorithms in **C++** (solutions auto-synced from NeetCode)
 - 🩺 Interested in **health-tech, fintech** and **developer tooling**
 - 🤝 Open to collaboration — feel free to open an issue or reach out on GitHub
+
+---
+
+## 📊 ghfind card
+
+<a href="https://ghfind.com/u/22Rupesh?ref=badge">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/22Rupesh?variant=radar&theme=dark" />
+    <img src="https://ghfind.com/api/card/mini/22Rupesh?variant=radar&theme=light" alt="22Rupesh ghfind developer score card" width="440" />
+  </picture>
+</a>
+
+Live score card from [ghfind](https://ghfind.com/u/22Rupesh) — updates automatically.
 
 ---
 
@@ -51,6 +65,8 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MERN Stack](https://img.shields.io/badge/MERN-MongoDB_Express_React_Node-472486?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-6366F1?style=for-the-badge)
 
 ### 🤖 AI / ML & Data
 
@@ -62,6 +78,7 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 ![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FE4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-7C3AED?style=for-the-badge)
 
 ### 🗄️ Databases
 
@@ -73,6 +90,7 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 ### 🧰 DevOps & Tools
 
 ![Docker](https://img.shields.io/badge/Docker-0DB7ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
@@ -101,6 +119,10 @@ I build production-grade web applications, agentic RAG systems, and end-to-end M
 - [**Fake Job Scam Detector**](https://github.com/22Rupesh/fake-job-scam-detector) — ML-powered web app that flags fraudulent job postings. ([Live](https://fake-job-scam-detector.vercel.app))
 - [**RAG Chatbot**](https://github.com/22Rupesh/RAG-CHATBOT) — document Q&A chatbot using FastAPI, Qdrant, Sentence Transformers and Groq Llama 3.3.
 - [**NeetCode Submissions**](https://github.com/22Rupesh/neetcode-submissions) — my accepted DSA solutions in C++, auto-synced from NeetCode.io.
+
+### 🔧 Recently hardened
+
+- Added cross-platform CMake/CTest CI to [MediLog-Engine](https://github.com/22Rupesh/MediLog-Engine), backend test CI to [Agentic-RAG](https://github.com/22Rupesh/Agentic-Rag), full-stack test + build CI to [TaskFlow](https://github.com/22Rupesh/TaskFlow), and data-pipeline unit tests to [PREDICTIVE-MODELLING-MLOPS](https://github.com/22Rupesh/PREDICTIVE-MODELLING-MLOPS).
 
 ---
 
